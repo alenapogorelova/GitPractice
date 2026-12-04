@@ -1,7 +1,7 @@
 
 def greet(name):
     """Приветствует пользователя."""
-    print(f"Привет, {name}!")
+    print(f"Здравствуйте, {name}!")
 
 
 if __name__ == "__main__":
